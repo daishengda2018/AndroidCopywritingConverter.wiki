@@ -1,1 +1,1 @@
-Welcome to the AndroidCopywritingConverter wiki!
+[参见](https://github.com/daishengda2018/AndroidCopywritingConverter/blob/master/%E5%85%B3%E4%BA%8E%E5%85%B3%E4%BA%8E%20Kotlin%20%E9%9D%99%E6%80%81%E4%BB%A3%E7%A0%81%E6%A3%80%E6%B5%8B%E5%B7%A5%E5%85%B7%20detekt%20.md)
